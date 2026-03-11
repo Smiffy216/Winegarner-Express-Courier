@@ -1,0 +1,326 @@
+import React from "react";
+
+export default function WinegarnerExpressCourier() {
+  return (
+    <div style={{ minHeight: "100vh", background: "#ffffff", color: "#0f172a", fontFamily: "Arial, sans-serif" }}>
+      <style>{`
+        .wec-container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+        .wec-hero-image {
+          width: 100%;
+          height: 440px;
+          object-position: top center;
+          object-fit: cover;
+          display: block;
+          transform: scale(1.04);
+          transform-origin: center center;
+          transition: transform 8s ease;
+        }
+        .wec-hero:hover .wec-hero-image {
+          transform: scale(1.08);
+        }
+        .wec-route-line {
+          position: relative;
+          flex: 1;
+          height: 4px;
+          background: linear-gradient(90deg,#1e3a8a,#ef4444);
+          border-radius: 999px;
+          overflow: hidden;
+        }
+        .wec-route-truck {
+          position: absolute;
+          top: 50%;
+          left: -28px;
+          transform: translateY(-50%);
+          animation: wecTruck 6s linear infinite;
+          font-size: 18px;
+        }
+        @keyframes wecTruck {
+          0% { left: -28px; }
+          100% { left: calc(100% - 10px); }
+        }
+        .wec-strip-track {
+          display: inline-block;
+          white-space: nowrap;
+          animation: wecMarquee 22s linear infinite;
+          font-weight: 700;
+          color: #facc15;
+          font-size: 20px;
+        }
+        @keyframes wecMarquee {
+          0% { transform: translateX(100%); }
+          100% { transform: translateX(-100%); }
+        }
+        @media (max-width: 768px) {
+          .wec-header { flex-direction: column; align-items: flex-start !important; gap: 14px; }
+          .wec-hero-title { font-size: 32px !important; }
+          .wec-services { grid-template-columns: 1fr !important; }
+          .wec-badges { justify-content: center; }
+          .wec-cities { justify-content: center; }
+        }
+      `}</style>
+
+      <header style={{ background: "#0f172a", color: "white", padding: "18px 0" }}>
+        <div className="wec-container wec-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <div>
+            <h1 style={{ margin: 0, fontSize: "28px", fontWeight: 700 }}>Winegarner Express Courier</h1>
+            <p style={{ margin: "6px 0 0", color: "#cbd5e1" }}>Reliable • Professional • On Time</p>
+          </div>
+          <a
+            href="tel:2162603856"
+            style={{ background: "#facc15", color: "#111827", padding: "12px 18px", borderRadius: "12px", fontWeight: 700, textDecoration: "none" }}
+          >
+            Call 216-260-3856
+          </a>
+        </div>
+      </header>
+
+      {/* BRAND STRIPE */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg,#1e3a8a,#ef4444)" }} />
+
+      <section className="wec-hero" style={{ position: "relative", overflow: "hidden", boxShadow: "0 12px 28px rgba(0,0,0,0.25)" }}>
+        <img
+          src="https://i.ibb.co/bMFNY4Nd/Chat-GPT-Image-Mar-10-2026-04-24-22-PM.png"
+          alt="Winegarner Express Courier"
+          className="wec-hero-image"
+        />
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "linear-gradient(90deg, rgba(15,23,42,0.45) 0%, rgba(15,23,42,0.18) 40%, rgba(15,23,42,0.05) 70%, rgba(15,23,42,0) 100%)"
+          }}
+        />
+      </section>
+
+      {/* HERO TEXT SECTION (moved off the image) */}
+      <section style={{ background: "#0f172a", color: "white", padding: "40px 24px" }}>
+        <div className="wec-container" style={{ textAlign: "center" }}>
+          <h2 className="wec-hero-title" style={{ margin: 0, fontSize: "44px", fontWeight: 800, lineHeight: 1.1 }}>
+            FAST & RELIABLE COURIER SERVICE
+          </h2>
+          <p style={{ margin: "14px 0 0", fontSize: "20px", color: "#fde68a", fontWeight: 700 }}>
+            CLEVELAND • SAME DAY DELIVERY
+          </p>
+
+          <div className="wec-badges" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px", marginTop: "18px" }}>
+            {[
+              "Same Day Delivery",
+              "Medical Courier",
+              "Document Delivery",
+              "Small Packages",
+            ].map((item) => (
+              <span
+                key={item}
+                style={{ background: "rgba(255,255,255,0.15)", padding: "8px 14px", borderRadius: "999px", fontSize: "14px", fontWeight: 700 }}
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+
+          <div style={{ marginTop: "22px" }}>
+            <a
+              href="tel:2162603856"
+              style={{ background: "#facc15", color: "#111827", padding: "14px 22px", borderRadius: "14px", fontWeight: 800, textDecoration: "none", display: "inline-block" }}
+            >
+              Call Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ background: "#0f172a", overflow: "hidden", padding: "14px 0" }}>
+        <div className="wec-strip-track">
+          <span style={{ margin: "0 32px" }}>🚚 Fast Local Delivery</span>
+          <span style={{ margin: "0 32px" }}>📦 Same-Day Service</span>
+          <span style={{ margin: "0 32px" }}>🏥 Medical Courier</span>
+          <span style={{ margin: "0 32px" }}>📄 Document Runs</span>
+          <span style={{ margin: "0 32px" }}>🚚 Fast Local Delivery</span>
+          <span style={{ margin: "0 32px" }}>📦 Same-Day Service</span>
+          <span style={{ margin: "0 32px" }}>🏥 Medical Courier</span>
+          <span style={{ margin: "0 32px" }}>📄 Document Runs</span>
+        </div>
+      </section>
+
+      {/* DELIVERY ROUTE LINE */}
+      <section style={{ background: "#ffffff", padding: "16px 0" }}>
+        <div className="wec-container" style={{ display: "flex", alignItems: "center", gap: "10px", justifyContent: "center" }}>
+          <div style={{ width: "12px", height: "12px", background: "#1e3a8a", borderRadius: "50%" }} />
+          <div className="wec-route-line">
+            <span className="wec-route-truck">🚚</span>
+          </div>
+          <div style={{ width: "12px", height: "12px", background: "#ef4444", borderRadius: "50%" }} />
+        </div>
+      </section>
+
+      <section style={{ background: "#ffffff", borderBottom: "1px solid #e2e8f0", padding: "28px 0" }}>
+        <div className="wec-container">
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "20px" }}>
+            <div>
+              <p style={{ margin: 0, fontSize: "12px", fontWeight: 700, letterSpacing: "0.2em", color: "#64748b", textTransform: "uppercase" }}>
+                Trusted Local Courier
+              </p>
+              <div style={{ marginTop: "10px", display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
+                <div style={{ color: "#facc15", fontSize: "22px" }}>★★★★★</div>
+                <span style={{ color: "#334155", fontWeight: 700 }}>Fast, reliable, professional service</span>
+              </div>
+            </div>
+
+            <div className="wec-cities" style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+              {[
+                "Cleveland",
+                "Euclid",
+                "Lakewood",
+                "Shaker Heights",
+                "Cleveland Heights",
+              ].map((city) => (
+                <span
+                  key={city}
+                  style={{ border: "1px solid #cbd5e1", background: "#f8fafc", padding: "9px 14px", borderRadius: "999px", fontSize: "14px", fontWeight: 700, color: "#334155" }}
+                >
+                  {city}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="wec-container" style={{ padding: "70px 24px" }}>
+        <h2 style={{ fontSize: "36px", margin: "0 0 18px", fontWeight: 800, textAlign: "center" }}>How It Works</h2>
+        <p style={{ margin: "0 0 34px", textAlign: "center", color: "#475569", fontSize: "18px" }}>
+          Simple, fast, and reliable courier service from pickup to delivery.
+        </p>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px", marginBottom: "60px" }}>
+          {[
+            ["1", "Request Pickup", "Call us or send your delivery details using the pickup form."],
+            ["2", "We Confirm", "We review the request, confirm timing, and coordinate the route."],
+            ["3", "Fast Delivery", "Your package is picked up and delivered with care and communication."],
+          ].map(([num, title, text]) => (
+            <div key={title} style={{ border: "1px solid #e2e8f0", borderRadius: "16px", padding: "24px", background: "#f8fafc", boxShadow: "0 4px 16px rgba(15,23,42,0.05)", textAlign: "center" }}>
+              <div style={{ width: "48px", height: "48px", margin: "0 auto 14px", borderRadius: "999px", background: "#0f172a", color: "white", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: "20px" }}>{num}</div>
+              <h3 style={{ margin: 0, fontSize: "22px", fontWeight: 700 }}>{title}</h3>
+              <p style={{ margin: "12px 0 0", color: "#475569", lineHeight: 1.6 }}>{text}</p>
+            </div>
+          ))}
+        </div>
+
+        <h2 style={{ fontSize: "36px", margin: "0 0 28px", fontWeight: 800 }}>Our Services</h2>
+        <div className="wec-services" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "20px" }}>
+          {[
+            ["Same Day Delivery", "Fast local courier service for urgent deliveries."],
+            ["Medical Courier", "Professional handling for medical deliveries."],
+            ["Document Delivery", "Secure delivery for legal and business documents."],
+            ["Small Packages", "Reliable parcel delivery across Cleveland."],
+          ].map(([title, text]) => (
+            <div key={title} style={{ border: "1px solid #e2e8f0", borderRadius: "16px", padding: "24px", background: "white", boxShadow: "0 4px 16px rgba(15,23,42,0.05)" }}>
+              <h3 style={{ margin: 0, fontSize: "22px", fontWeight: 700 }}>{title}</h3>
+              <p style={{ margin: "12px 0 0", color: "#475569", lineHeight: 1.6 }}>{text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section style={{ background: "#ffffff", padding: "30px 24px 10px" }}>
+        <div className="wec-container">
+          <h2 style={{ fontSize: "36px", margin: "0 0 24px", fontWeight: 800, textAlign: "center" }}>Customer Reviews</h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px" }}>
+            {[
+              ["★★★★★", "Fast pickup, professional communication, and dependable delivery service.", "Local Business Client"],
+              ["★★★★★", "Great option for urgent document runs and same-day needs around Cleveland.", "Office Manager"],
+              ["★★★★★", "Friendly, reliable, and easy to work with. Exactly what you want from a courier service.", "Healthcare Partner"],
+            ].map(([stars, text, name]) => (
+              <div key={name} style={{ border: "1px solid #e2e8f0", borderRadius: "16px", padding: "24px", background: "#f8fafc", boxShadow: "0 4px 16px rgba(15,23,42,0.05)" }}>
+                <div style={{ color: "#facc15", fontSize: "22px", marginBottom: "12px" }}>{stars}</div>
+                <p style={{ margin: 0, color: "#334155", lineHeight: 1.7 }}>{text}</p>
+                <p style={{ margin: "16px 0 0", fontWeight: 700 }}>{name}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section style={{ background: "#f1f5f9", padding: "56px 24px", textAlign: "center" }}>
+        <div className="wec-container">
+          <h2 style={{ fontSize: "36px", margin: 0, fontWeight: 800 }}>Service Area</h2>
+          <p style={{ margin: "18px 0 28px", fontSize: "22px", color: "#334155" }}>
+            Cleveland • Euclid • Lakewood • Shaker Heights • Cleveland Heights
+          </p>
+
+          <div style={{ overflow: "hidden", borderRadius: "18px", boxShadow: "0 8px 24px rgba(15,23,42,0.12)", border: "1px solid #cbd5e1", background: "white" }}>
+            <iframe
+              title="Winegarner Express Courier Service Area Map"
+              src="https://www.google.com/maps?q=Cleveland,Ohio&output=embed"
+              style={{ width: "100%", height: "360px", border: 0, display: "block" }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="wec-container" style={{ padding: "70px 24px" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "40px" }}>
+          <div>
+            <h2 style={{ fontSize: "36px", margin: 0, fontWeight: 800 }}>Request Pickup</h2>
+            <p style={{ marginTop: "14px", color: "#475569", lineHeight: 1.6 }}>
+              Need a delivery picked up? Send us the details and we'll contact you quickly to confirm.
+            </p>
+
+            <form
+              action="mailto:alextiff@winegarnerexpress.org?subject=Pickup%20Request"
+              method="post"
+              encType="text/plain"
+              style={{ marginTop: "24px", display: "flex", flexDirection: "column", gap: "14px" }}
+            >
+              <input name="Name" placeholder="Your Name" style={{ padding: "12px", borderRadius: "10px", border: "1px solid #cbd5e1" }} />
+              <input name="Phone" placeholder="Phone Number" style={{ padding: "12px", borderRadius: "10px", border: "1px solid #cbd5e1" }} />
+              <input name="Pickup Location" placeholder="Pickup Location" style={{ padding: "12px", borderRadius: "10px", border: "1px solid #cbd5e1" }} />
+              <input name="Delivery Location" placeholder="Delivery Location" style={{ padding: "12px", borderRadius: "10px", border: "1px solid #cbd5e1" }} />
+              <textarea name="Delivery Details" placeholder="What needs delivered?" style={{ padding: "12px", borderRadius: "10px", border: "1px solid #cbd5e1", minHeight: "90px" }} />
+
+              <button type="submit" style={{ background: "#facc15", border: "none", padding: "14px", borderRadius: "12px", fontWeight: 800, cursor: "pointer" }}>
+                Send Pickup Request
+              </button>
+              <p style={{ margin: 0, fontSize: "13px", color: "#64748b" }}>
+                Clicking submit will open your email app with the pickup request details.
+              </p>
+            </form>
+          </div>
+
+          <div style={{ textAlign: "center" }}>
+            <h2 style={{ fontSize: "36px", margin: 0, fontWeight: 800 }}>Contact</h2>
+            <p style={{ margin: "18px 0 8px", fontSize: "20px" }}>Phone: 216-260-3856</p>
+            <p style={{ margin: 0, fontSize: "20px" }}>Email: alextiff@winegarnerexpress.org</p>
+          </div>
+        </div>
+      </section>
+
+      <footer style={{ background: "#0f172a", color: "white", textAlign: "center", padding: "24px" }}>
+        © 2026 Winegarner Express Courier
+      </footer>
+
+      {/* FLOATING CALL BUTTON */}
+      <a
+        href="tel:2162603856"
+        style={{
+          position: "fixed",
+          right: "20px",
+          bottom: "20px",
+          background: "#facc15",
+          color: "#111827",
+          padding: "14px 18px",
+          borderRadius: "999px",
+          fontWeight: 800,
+          textDecoration: "none",
+          boxShadow: "0 8px 20px rgba(0,0,0,0.25)",
+          zIndex: 1000
+        }}
+      >
+        📞 Call Now
+      </a>
+    </div>
+  );
+}
+
